@@ -1,12 +1,347 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es" data-mode="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blog</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Kevin Coley</title>
+<meta name="description" content="Ideas y aprendizajes sobre diseño, marca y estrategia visual.">
+<link rel="canonical" href="https://www.kcoleyv.com/blog/">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAUCAYAAABvVQZ0AAAACXBIWXMAAAsSAAALEgHS3X78AAABqklEQVQ4ja2UIW/bQBTHf+5GLwu+c3hssqH6A3TRyCpVMXNJDLpvsOJJNejgikYHGhiNm4xFLhuJaSfZwEGpT3LgDaS+zcoG2vgvnU7vPd3v7r27e44xBgCl1BnwhqfrHvheluXGkVIOgR/A62eAWv0Czl4IIb4C7w4AAQwBz5FSboBXB8IAOOoL1MJ608u/Dc/zmUwmANzcfOnYeb4iz3OCIEApF61r0jSlKIo/ACmlacf19WfTNFvTNFszHo9NVa1N02xNVa3NxcUHa7ejqtbm5OStXd9J0/f9x1Pk3N7OEUKgtSaKIpIkQQhh4wBCCMIw/F+aXmduQb7vWdD5eUSWZcRxjBADyrL4N0wptVfUsixs3QCyLGMwGLBarR7j5T4sCALrXCwWTKdThBDMZjFa1zY2n89RykUphdaa09P3NmZr5rqudSbJld0xjmOWyyVaawCOjwObweXlx85tdtK8u8sAqOuaJLkijmMARqMRURQRhiG+75Gm6f6zABwppdkr1DPV6w/oHfatJ9bPI+ATu+Z2iB6AmWOMQSk1BGbsmtxTtWHXtu9/A3SZufa2Hk5zAAAAAElFTkSuQmCC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kevin Coley">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://www.kcoleyv.com/blog/">
+<meta property="og:title" content="Blog | Kevin Coley">
+<meta property="og:description" content="Ideas y aprendizajes sobre diseño, marca y estrategia visual.">
+<meta property="og:image" content="https://www.kcoleyv.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog | Kevin Coley">
+<meta name="twitter:description" content="Ideas y aprendizajes sobre diseño, marca y estrategia visual.">
+<meta name="twitter:image" content="https://www.kcoleyv.com/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+/* Aplica la preferencia guardada antes de pintar. Por defecto: modo claro y español. */
+try{var d=document.documentElement,m=localStorage.getItem('kc-mode'),l=localStorage.getItem('kc-lang');
+if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
+</script>
+<style>
+  :root{
+    --dark:#1a1a1a; --dark-deep:#141414; --light:#fafafa; --light-alt:#f0f0ea;
+    --accent:#94aa0e; --accent-soft:rgba(148,170,14,0.16);
+    --ink:#1f1f1f; --paper:#f5f5f2; --muted:#8a8a85; --muted-dark:#9a9a92;
+    --glass-light-bg:rgba(255,255,255,0.55); --glass-light-border:rgba(31,31,31,0.08);
+    --glass-dark-bg:rgba(255,255,255,0.06); --glass-dark-border:rgba(255,255,255,0.14);
+    --sans:'DM Sans', sans-serif; --display:'DM Sans', sans-serif; --mono:'DM Sans', sans-serif;
+    --bg:var(--light); --fg:var(--ink); --soft:#4a4a46; --line:var(--glass-light-border);
+    --card-bg:var(--glass-light-bg); --card-shadow:0 8px 30px -12px rgba(31,31,31,0.12);
+  }
+  [data-mode="dark"]{
+    --bg:var(--dark); --fg:var(--paper); --soft:#b6b6ae; --line:var(--glass-dark-border);
+    --card-bg:var(--glass-dark-bg); --card-shadow:none;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--sans); color:var(--fg); background:var(--bg); line-height:1.6; -webkit-font-smoothing:antialiased; transition:background .3s ease, color .3s ease;}
+  img,svg{display:block; max-width:100%;}
+  a{color:inherit; text-decoration:none;}
+  button{font:inherit; border:none; background:none; cursor:pointer; color:inherit;}
+  ul{list-style:none;}
+  h1,h2{font-family:var(--display); font-weight:800; line-height:1.05; letter-spacing:-0.015em;}
+  h3{font-family:var(--sans); font-weight:600; line-height:1.2;}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:3px;}
+  .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+  html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"]{display:none;}
+  .eyebrow{font-family:var(--mono); font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; display:flex; align-items:center; gap:0.5rem; margin-bottom:1.25rem; opacity:0.8;}
+  .eyebrow::before{content:''; width:6px; height:6px; border-radius:50%; background:var(--accent); flex-shrink:0;}
+
+  /* ===== NAVBAR: igual que Home v2 ===== */
+  .navbar{
+    position:fixed; top:0; left:0; right:0; z-index:100; box-sizing:border-box;
+    --nb-glass-bg:rgba(0,0,0,0.32);
+    color:var(--nb-text, var(--paper)); background:var(--nb-glass-bg);
+    border-bottom:1px solid var(--nb-glass-border, var(--glass-dark-border));
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    transition:color .3s ease, background .3s ease, border-color .3s ease;
+  }
+  .navbar[data-on="light"]{--nb-text:var(--ink); --nb-glass-bg:var(--glass-light-bg); --nb-glass-border:var(--glass-light-border);}
+  .navbar-row{display:flex; justify-content:space-between; align-items:center; padding:1rem 6vw;}
+  .monogram{font-family:var(--mono); font-weight:500; font-size:1rem; letter-spacing:0.1em; border:1px solid var(--nb-glass-border, var(--glass-dark-border)); border-radius:50%; width:2.6rem; height:2.6rem; display:flex; align-items:center; justify-content:center; transition:border-color .3s ease;}
+  .nav-links{display:flex; gap:2.25rem; font-family:var(--mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase;}
+  .nav-links a{position:relative; padding-bottom:2px; opacity:0.85; transition:opacity .2s;}
+  .nav-links a:hover, .nav-links a[aria-current]{opacity:1;}
+  .nav-links a::after{content:''; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--accent); transition:width .25s ease;}
+  .nav-links a:hover::after, .nav-links a[aria-current]::after{width:100%;}
+  .nav-toggle{display:none; background:none; border:none; color:inherit; cursor:pointer; width:2.2rem; height:2.2rem; padding:0; align-items:center; justify-content:center; position:relative;}
+  .nav-toggle svg{width:22px; height:22px; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); transition:opacity .2s ease;}
+  .nav-toggle .icon-close{opacity:0;}
+  .navbar[data-open="true"] .nav-toggle .icon-burger{opacity:0;}
+  .navbar[data-open="true"] .nav-toggle .icon-close{opacity:1;}
+  .nav-dropdown{display:flex; flex-direction:column; max-height:0; overflow:hidden; transition:max-height .35s ease;}
+  .navbar[data-open="true"] .nav-dropdown{max-height:20rem;}
+  .nav-dropdown a{padding:1.1rem 6vw; font-family:var(--sans); font-weight:600; font-size:0.95rem; letter-spacing:0.02em; color:var(--nb-text, var(--paper)); border-top:1px solid var(--nb-glass-border, var(--glass-dark-border)); transition:background .2s ease, border-color .3s ease;}
+  .nav-dropdown a:hover{background:var(--accent-soft);}
+  .nav-ctrl{display:flex; align-items:center; gap:0.75rem;}
+  .seg{display:flex; padding:2px; border:1px solid var(--nb-glass-border, var(--glass-dark-border)); border-radius:999px; transition:border-color .3s ease;}
+  .seg button{font-size:0.72rem; font-weight:600; letter-spacing:0.08em; padding:0.28rem 0.65rem; border-radius:999px; opacity:0.75; transition:background .2s, opacity .2s;}
+  .seg button[aria-pressed="true"]{background:var(--accent); color:var(--dark-deep); opacity:1;}
+  .sw{position:relative; width:3.4rem; height:1.9rem; border-radius:999px; border:1px solid var(--nb-glass-border, var(--glass-dark-border)); transition:border-color .3s ease;}
+  .knob{position:absolute; top:3px; left:3px; width:1.4rem; height:1.4rem; border-radius:50%; background:var(--accent); color:var(--dark-deep); display:grid; place-items:center; transition:transform .25s ease;}
+  .knob svg{width:13px; height:13px; grid-area:1/1;}
+  .knob .m{display:none;}
+  .sw[aria-checked="true"] .knob{transform:translateX(1.5rem);}
+  .sw[aria-checked="true"] .knob .s{display:none;}
+  .sw[aria-checked="true"] .knob .m{display:block;}
+
+  /* ===== Cabecera del blog ===== */
+  .page{padding:8rem 6vw 7rem;}
+  .inner{max-width:1180px; margin:0 auto;}
+  .head h1{font-size:clamp(2.4rem, 4vw + 1rem, 3.75rem); max-width:18ch; margin-bottom:1.1rem;}
+  .head p.intro{max-width:48ch; color:var(--soft); font-size:1.1rem;}
+  .filters{display:flex; flex-wrap:wrap; gap:0.5rem; margin:2.5rem 0 2.25rem;}
+  .chip{display:inline-flex; align-items:center; padding:0.4rem 0.95rem; border:1px solid var(--line); border-radius:999px; font-family:var(--mono); font-size:0.72rem; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; transition:background .2s ease, border-color .2s ease;}
+  .chip:hover{background:var(--accent-soft); border-color:var(--accent);}
+  .chip[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--dark-deep);}
+
+  /* ===== Tarjetas ===== */
+  .grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); gap:1.5rem;}
+  .pc{position:relative; display:flex; flex-direction:column; overflow:hidden; background:var(--card-bg); border:1px solid var(--line); border-radius:18px; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:var(--card-shadow); transition:transform .3s ease, box-shadow .3s ease;}
+  .pc:hover{transform:translateY(-4px);}
+  .pc-cover{position:relative; aspect-ratio:16/9; overflow:hidden; background:linear-gradient(160deg, var(--dark-deep) 30%, #3d4806 70%, var(--accent));}
+  .pc-cover img{width:100%; height:100%; object-fit:cover;}
+  .pc-cover.ph::after{content:''; position:absolute; inset:0; opacity:0.14; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");}
+  .pc-body{display:flex; flex-direction:column; gap:0.7rem; flex:1; padding:1.5rem 1.6rem 1.7rem;}
+  .pc-tags{display:flex; flex-wrap:wrap; gap:0.3rem 0.9rem; font-size:0.68rem; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:var(--soft);}
+  .pc h3{font-size:1.35rem; font-weight:700;}
+  .pc h3 a::after{content:''; position:absolute; inset:0;}
+  .pc a:focus-visible{outline:none;}
+  .pc:has(a:focus-visible){outline:2px solid var(--accent); outline-offset:3px;}
+  .pc-ex{font-size:0.95rem; color:var(--soft); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
+  .pc-meta{font-size:0.8125rem; color:var(--soft);}
+  .pc-more{margin-top:auto; padding-top:0.4rem; font-family:var(--mono); font-size:0.78rem; font-weight:500; letter-spacing:0.08em; text-transform:uppercase;}
+  .pc.feat{grid-column:1/-1; flex-direction:row;}
+  .pc.feat .pc-cover{flex:1.1; aspect-ratio:auto; min-height:20rem;}
+  .pc.feat .pc-body{flex:1; justify-content:center; padding:2.5rem;}
+  .pc.feat h3{font-size:clamp(1.6rem, 2vw + 0.8rem, 2.2rem); font-weight:800; line-height:1.1; letter-spacing:-0.015em;}
+  .pc.feat .pc-ex{font-size:1.05rem; -webkit-line-clamp:4;}
+  .state{padding:3rem 0; color:var(--soft);}
+  .more-wrap{display:flex; justify-content:center; margin-top:2.5rem;}
+  .btn{display:inline-flex; align-items:center; gap:0.6rem; font-family:var(--mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; padding:0.95rem 1.8rem; border-radius:999px; border:1px solid var(--line); font-weight:500; transition:transform .2s ease, background .2s ease, border-color .2s ease;}
+  .btn:hover{transform:translateY(-2px); background:var(--accent-soft); border-color:var(--accent);}
+
+  /* ===== FOOTER: igual que Home v2 ===== */
+  .footer{background:var(--dark-deep); color:var(--muted-dark); padding:2.8rem 6vw; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.04em;}
+  .footer-links{display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;}
+  .footer-links a:hover{color:var(--accent);}
+  .footer-sep{opacity:0.45;}
+
+  @media (max-width:900px){
+    .nav-links{gap:1.25rem;}
+    .pc.feat{flex-direction:column;}
+    .pc.feat .pc-cover{flex:none; aspect-ratio:16/9; min-height:0;}
+    .pc.feat .pc-body{padding:1.5rem 1.6rem 1.7rem;}
+  }
+  @media (max-width:640px){
+    .nav-links{display:none;}
+    .nav-toggle{display:flex;}
+    .page{padding:6.5rem 6vw 4.5rem;}
+    .grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;} *{transition:none !important;}}
+</style>
 </head>
 <body>
-  <h1>Hola, mundo</h1>
-  <p>Esto será un blog.</p>
+
+<nav class="navbar" id="navbar" data-on="light" data-open="false">
+  <div class="navbar-row">
+    <a class="monogram" href="/" aria-label="kcoleyv.com">KC</a>
+    <div class="nav-links">
+      <a href="/#about"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a>
+      <a href="/#services"><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <a href="/#contact"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+    </div>
+    <div class="nav-ctrl">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="sw" id="modeSw" type="button" role="switch" aria-checked="false">
+        <span class="knob">
+          <svg class="s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="m" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </span>
+        <span class="sr"><span data-l="es">Modo oscuro</span><span data-l="en">Dark mode</span></span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDropdown">
+        <svg class="icon-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav-dropdown" id="navDropdown">
+    <a href="/#about"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a>
+    <a href="/#services"><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+  </div>
+</nav>
+
+<main class="page" id="pageMain" data-theme="light">
+  <div class="inner">
+    <header class="head">
+      <p class="eyebrow">Blog</p>
+      <h1><span data-l="es">Ideas y aprendizajes, en detalle</span><span data-l="en">Ideas and lessons, in detail</span></h1>
+      <p class="intro"><span data-l="es">Escribo sobre diseño, marca y estrategia visual.</span><span data-l="en">I write about design, branding and visual strategy.</span></p>
+    </header>
+
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por etiqueta / Filter by tag"></div>
+    <p class="sr" id="status" aria-live="polite"></p>
+    <ul class="grid" id="grid"></ul>
+    <p class="state" id="state"><span data-l="es">Cargando entradas…</span><span data-l="en">Loading posts…</span></p>
+    <div class="more-wrap"><button class="btn" id="more" type="button" hidden></button></div>
+  </div>
+</main>
+
+<footer class="footer" id="footer" data-theme="dark">
+  <span>Kevin Coley © 2026</span>
+  <div class="footer-links">
+    <a href="mailto:hola@kcoleyv.com">hola@kcoleyv.com</a>
+    <span class="footer-sep">·</span>
+    <a href="https://www.linkedin.com/in/kcoleyv" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <span class="footer-sep">·</span>
+    <span>Cartagena de Indias, Colombia</span>
+  </div>
+</footer>
+
+<!-- Datos de ejemplo: solo se usan al abrir este archivo con doble clic (file://). Puedes borrarlos. -->
+<script type="application/json" id="seed">[{"slug":"identidad-visual-tres-decisiones","url":"/blog/identidad-visual-tres-decisiones.html","date":"2026-12-11","readMin":6,"cover":null,"tags":[{"slug":"branding","es":"Branding","en":"Branding"},{"slug":"identidad-visual","es":"Identidad visual","en":"Visual identity"}],"es":{"title":"Una identidad visual cabe en tres decisiones","excerpt":"Antes de elegir un logo o una paleta, conviene fijar tres cosas: qué dice la marca, cómo suena y dónde vive."},"en":{"title":"A visual identity fits in three decisions","excerpt":"Before picking a logo or a palette, settle three things: what the brand says, how it sounds, and where it lives."}},{"slug":"tono-de-voz-dos-adjetivos","url":"/blog/tono-de-voz-dos-adjetivos.html","date":"2026-11-27","readMin":4,"cover":null,"tags":[{"slug":"branding","es":"Branding","en":"Branding"},{"slug":"copywriting","es":"Copywriting","en":"Copywriting"}],"es":{"title":"Un tono de voz con dos adjetivos","excerpt":"Texto de ejemplo: cómo definir cómo suena una marca sin escribir un manual de cuarenta páginas."},"en":{"title":"A tone of voice in two adjectives","excerpt":"Sample text: how to define how a brand sounds without writing a forty-page manual."}},{"slug":"portafolio-que-se-lee-en-un-minuto","url":"/blog/portafolio-que-se-lee-en-un-minuto.html","date":"2026-11-10","readMin":5,"cover":null,"tags":[{"slug":"diseno-grafico","es":"Diseño gráfico","en":"Graphic design"}],"es":{"title":"Un portafolio que se lee en un minuto","excerpt":"Texto de ejemplo: qué mostrar, qué dejar fuera y cómo ordenar los proyectos para quien tiene poco tiempo."},"en":{"title":"A portfolio you can read in a minute","excerpt":"Sample text: what to show, what to leave out, and how to order projects for someone short on time."}},{"slug":"ilustracion-en-la-marca","url":"/blog/ilustracion-en-la-marca.html","date":"2026-10-22","readMin":7,"cover":null,"tags":[{"slug":"ilustracion","es":"Ilustración","en":"Illustration"},{"slug":"branding","es":"Branding","en":"Branding"}],"es":{"title":"Ilustración como parte de la marca","excerpt":"Texto de ejemplo: cuándo una ilustración suma identidad y cuándo es solo decoración."},"en":{"title":"Illustration as part of the brand","excerpt":"Sample text: when an illustration adds identity and when it is just decoration."}}]</script>
+
+<script>
+/*
+  Este índice lee /blog/posts.json. Formato de cada entrada:
+  { "slug":"mi-post", "url":"/blog/mi-post.html", "date":"2026-12-11", "readMin":6, "cover":"/blog/img/mi-post.jpg" | null,
+    "tags":[{"slug":"branding","es":"Branding","en":"Branding"}],
+    "es":{"title":"...","excerpt":"..."}, "en":{"title":"...","excerpt":"..."} }
+  Se ordenan solas por fecha (la más reciente primero).
+*/
+(function(){
+  var d=document, r=d.documentElement, $=function(s){return d.querySelector(s)};
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+  /* ---- Menú móvil ---- */
+  var navbar=$('#navbar'), toggle=$('#navToggle'), dropdown=$('#navDropdown');
+  var MENU={es:['Abrir menú','Cerrar menú'], en:['Open menu','Close menu']};
+  function setOpen(open){
+    navbar.setAttribute('data-open', open?'true':'false');
+    toggle.setAttribute('aria-expanded', open?'true':'false');
+    toggle.setAttribute('aria-label', MENU[r.lang][open?1:0]);
+  }
+  toggle.addEventListener('click', function(){ setOpen(navbar.getAttribute('data-open')!=='true'); });
+  dropdown.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setOpen(false); }); });
+  window.addEventListener('resize', function(){ if(window.innerWidth>640) setOpen(false); });
+
+  /* ---- Navbar adaptable ---- */
+  var sections=Array.prototype.slice.call(d.querySelectorAll('[data-theme]')), ticking=false;
+  function updateNavbarTheme(){
+    ticking=false;
+    var probeY=navbar.offsetHeight+1, current=null, i, j;
+    for(i=0;i<sections.length;i++){
+      var rect=sections[i].getBoundingClientRect();
+      if(rect.top<=probeY && rect.bottom>probeY){ current=sections[i]; break; }
+    }
+    if(!current){ for(j=sections.length-1;j>=0;j--){ if(sections[j].getBoundingClientRect().top<=probeY){ current=sections[j]; break; } } }
+    if(current) navbar.setAttribute('data-on', current.getAttribute('data-theme')==='dark'?'dark':'light');
+  }
+  function onScroll(){ if(!ticking){ window.requestAnimationFrame(updateNavbarTheme); ticking=true; } }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  d.addEventListener('kc:mode', onScroll);
+
+  /* ---- Modo claro / oscuro ---- */
+  var main=$('#pageMain'), sw=$('#modeSw');
+  function setMode(m,save){
+    r.dataset.mode=m; main.setAttribute('data-theme',m);
+    sw.setAttribute('aria-checked', m==='dark');
+    if(save) store('kc-mode',m);
+    d.dispatchEvent(new Event('kc:mode'));
+  }
+  sw.addEventListener('click', function(){ setMode(r.dataset.mode==='dark'?'light':'dark',1); });
+
+  /* ---- Textos de la interfaz y metadatos por idioma ---- */
+  var T={
+    es:{all:'Todas', min:'min de lectura', read:'Leer entrada', more:'Ver más entradas', empty:'Aún no hay entradas en esta etiqueta.', err:'No se pudieron cargar las entradas. Inténtalo de nuevo más tarde.', one:'entrada', many:'entradas', loc:'es-CO'},
+    en:{all:'All', min:'min read', read:'Read post', more:'Show more posts', empty:'No posts under this tag yet.', err:'Posts could not be loaded. Please try again later.', one:'post', many:'posts', loc:'en-US'}
+  };
+  var META={
+    es:{t:'Blog | Kevin Coley', d:'Ideas y aprendizajes sobre diseño, marca y estrategia visual.'},
+    en:{t:'Blog | Kevin Coley', d:'Ideas and lessons on design, branding and visual strategy.'}
+  };
+  function meta(s,v){var e=$(s); if(e) e.setAttribute('content',v);}
+
+  /* ---- Listado ---- */
+  var PAGE=9, shown=PAGE, posts=[], failed=false;
+  var tag=(new URLSearchParams(location.search).get('tag')||'');
+  var grid=$('#grid'), filters=$('#filters'), stateEl=$('#state'), moreBtn=$('#more'), status=$('#status');
+
+  function render(){
+    var t=T[r.lang], map={}, list;
+    posts.forEach(function(p){ (p.tags||[]).forEach(function(x){ map[x.slug]=x; }); });
+    if(tag && !map[tag]) tag='';
+    filters.innerHTML=(Object.keys(map).length?[{slug:'',lbl:t.all}].concat(Object.keys(map).map(function(k){return {slug:k,lbl:map[k][r.lang]||map[k].es}})).map(function(c){
+      return '<button class="chip" type="button" data-tag="'+esc(c.slug)+'" aria-pressed="'+(c.slug===tag)+'">'+esc(c.lbl)+'</button>';
+    }).join(''):'');
+    list=posts.filter(function(p){ return !tag || (p.tags||[]).some(function(x){return x.slug===tag}); });
+    grid.innerHTML=list.slice(0,shown).map(function(p,i){
+      var c=p[r.lang]||p.es, tg=(p.tags||[]).slice(0,2).map(function(x){return '<span>'+esc(x[r.lang]||x.es)+'</span>'}).join('');
+      var date=new Date(p.date+'T12:00:00').toLocaleDateString(t.loc,{day:'numeric',month:'long',year:'numeric'});
+      return '<li class="pc'+(i===0?' feat':'')+'"><div class="pc-cover'+(p.cover?'':' ph')+'">'+(p.cover?'<img src="'+esc(p.cover)+'" alt="" loading="lazy">':'')+'</div>'
+        +'<div class="pc-body"><div class="pc-tags">'+tg+'</div><h3><a href="'+esc(p.url)+'">'+esc(c.title)+'</a></h3>'
+        +'<p class="pc-ex">'+esc(c.excerpt)+'</p><p class="pc-meta">'+esc(date)+' · '+esc(p.readMin)+' '+t.min+'</p>'
+        +'<span class="pc-more" aria-hidden="true">'+t.read+' →</span></div></li>';
+    }).join('');
+    stateEl.hidden=!(failed||!list.length);
+    stateEl.textContent=failed?t.err:(list.length?'':t.empty);
+    moreBtn.hidden=list.length<=shown; moreBtn.textContent=t.more;
+    status.textContent=failed?'':list.length+' '+(list.length===1?t.one:t.many);
+  }
+  filters.addEventListener('click', function(e){
+    var b=e.target.closest('[data-tag]'); if(!b) return;
+    tag=b.dataset.tag; shown=PAGE;
+    try{history.replaceState(null,'', tag?'?tag='+encodeURIComponent(tag):location.pathname)}catch(x){}
+    render();
+  });
+  moreBtn.addEventListener('click', function(){ shown+=PAGE; render(); });
+
+  /* ---- Idioma ---- */
+  function setLang(l,save){
+    var m=META[l]; r.lang=l; d.title=m.t;
+    meta('meta[name=description]',m.d); meta('meta[property="og:title"]',m.t); meta('meta[property="og:description"]',m.d);
+    meta('meta[name="twitter:title"]',m.t); meta('meta[name="twitter:description"]',m.d);
+    meta('meta[property="og:locale"]', l==='en'?'en_US':'es_CO');
+    d.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l); });
+    setOpen(navbar.getAttribute('data-open')==='true');
+    if(save) store('kc-lang',l);
+    if(posts.length||failed) render();
+  }
+  d.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang,1); }); });
+
+  /* ---- Carga de posts.json ---- */
+  function load(){
+    fetch('/blog/posts.json',{cache:'no-cache'}).then(function(res){ if(!res.ok) throw 0; return res.json(); })
+    .catch(function(){ if(location.protocol==='file:') return JSON.parse($('#seed').textContent); throw 0; })
+    .then(function(data){
+      posts=data.sort(function(a,b){ return a.date<b.date?1:-1; }); render();
+    }).catch(function(){ failed=true; render(); });
+  }
+
+  setLang(r.lang==='en'?'en':'es',0);
+  setMode(r.dataset.mode==='dark'?'dark':'light',0);
+  updateNavbarTheme();
+  load();
+})();
+</script>
 </body>
 </html>
