@@ -1,0 +1,40 @@
+name: Actualizar índice del blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "blog/*.html"
+      - "!blog/index.html"
+      - "scripts/build_posts_json.py"
+      - ".github/workflows/blog-index.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blog-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener el repositorio
+        uses: actions/checkout@v4
+
+      - name: Generar blog/posts.json
+        run: python3 scripts/build_posts_json.py blog
+
+      - name: Guardar cambios si los hay
+        run: |
+          if [ -z "$(git status --porcelain -- blog/posts.json)" ]; then
+            echo "posts.json no cambió. Nada que publicar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog/posts.json
+          git commit -m "chore(blog): actualizar posts.json"
+          git push
