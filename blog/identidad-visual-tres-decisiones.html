@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es" data-mode="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una identidad visual cabe en tres decisiones | Kevin Coley</title>
+<meta name="description" content="Antes de elegir un logo o una paleta, conviene fijar tres cosas: qué dice la marca, cómo suena y dónde vive.">
+<link rel="canonical" href="https://www.kcoleyv.com/blog/identidad-visual-tres-decisiones.html">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAUCAYAAABvVQZ0AAAACXBIWXMAAAsSAAALEgHS3X78AAABqklEQVQ4ja2UIW/bQBTHf+5GLwu+c3hssqH6A3TRyCpVMXNJDLpvsOJJNejgikYHGhiNm4xFLhuJaSfZwEGpT3LgDaS+zcoG2vgvnU7vPd3v7r27e44xBgCl1BnwhqfrHvheluXGkVIOgR/A62eAWv0Czl4IIb4C7w4AAQwBz5FSboBXB8IAOOoL1MJ608u/Dc/zmUwmANzcfOnYeb4iz3OCIEApF61r0jSlKIo/ACmlacf19WfTNFvTNFszHo9NVa1N02xNVa3NxcUHa7ejqtbm5OStXd9J0/f9x1Pk3N7OEUKgtSaKIpIkQQhh4wBCCMIw/F+aXmduQb7vWdD5eUSWZcRxjBADyrL4N0wptVfUsixs3QCyLGMwGLBarR7j5T4sCALrXCwWTKdThBDMZjFa1zY2n89RykUphdaa09P3NmZr5rqudSbJld0xjmOWyyVaawCOjwObweXlx85tdtK8u8sAqOuaJLkijmMARqMRURQRhiG+75Gm6f6zABwppdkr1DPV6w/oHfatJ9bPI+ATu+Z2iB6AmWOMQSk1BGbsmtxTtWHXtu9/A3SZufa2Hk5zAAAAAElFTkSuQmCC">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kevin Coley">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://www.kcoleyv.com/blog/identidad-visual-tres-decisiones.html">
+<meta property="og:title" content="Una identidad visual cabe en tres decisiones">
+<meta property="og:description" content="Antes de elegir un logo o una paleta, conviene fijar tres cosas: qué dice la marca, cómo suena y dónde vive.">
+<meta property="og:image" content="https://www.kcoleyv.com/blog/img/og-identidad-visual.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Una identidad visual cabe en tres decisiones">
+<meta name="twitter:description" content="Antes de elegir un logo o una paleta, conviene fijar tres cosas: qué dice la marca, cómo suena y dónde vive.">
+<meta name="twitter:image" content="https://www.kcoleyv.com/blog/img/og-identidad-visual.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+<script>
+/* Aplica la preferencia guardada antes de pintar. Por defecto: modo claro y español. */
+try{var d=document.documentElement,m=localStorage.getItem('kc-mode'),l=localStorage.getItem('kc-lang');
+if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
+</script>
+
+<style>
+  /* ===== Tokens y base: idénticos a kcoleyv.html ===== */
+  :root{
+    --dark:#1a1a1a; --dark-deep:#141414; --light:#fafafa; --light-alt:#f0f0ea;
+    --accent:#94aa0e; --accent-soft:rgba(148,170,14,0.16);
+    --ink:#1f1f1f; --paper:#f5f5f2; --muted:#8a8a85; --muted-dark:#9a9a92;
+    --glass-light-bg:rgba(255,255,255,0.55); --glass-light-border:rgba(31,31,31,0.08);
+    --glass-dark-bg:rgba(255,255,255,0.06); --glass-dark-border:rgba(255,255,255,0.14);
+    --sans:'DM Sans', sans-serif; --display:'DM Sans', sans-serif; --mono:'DM Sans', sans-serif;
+
+    /* Modo del post (claro por defecto) */
+    --bg:var(--light); --fg:var(--ink); --soft:#4a4a46; --line:var(--glass-light-border);
+    --card-bg:var(--glass-light-bg); --card-shadow:0 8px 30px -12px rgba(31,31,31,0.12);
+    --bar-bg:rgba(255,255,255,0.72); --tip-bg:var(--dark); --tip-fg:var(--paper);
+  }
+  [data-mode="dark"]{
+    --bg:var(--dark); --fg:var(--paper); --soft:#b6b6ae; --line:var(--glass-dark-border);
+    --card-bg:var(--glass-dark-bg); --card-shadow:none;
+    --bar-bg:rgba(20,20,20,0.72); --tip-bg:var(--paper); --tip-fg:var(--dark);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--sans); color:var(--fg); background:var(--bg); line-height:1.6; -webkit-font-smoothing:antialiased; transition:background .3s ease, color .3s ease;}
+  img,svg{display:block; max-width:100%;}
+  a{color:inherit; text-decoration:none;}
+  button{font:inherit; border:none; background:none; cursor:pointer; color:inherit;}
+  ul{list-style:none;}
+  h1,h2{font-family:var(--display); font-weight:800; line-height:1.05; letter-spacing:-0.015em;}
+  h3{font-family:var(--sans); font-weight:600; line-height:1.2;}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:3px;}
+  .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+  html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"]{display:none;}
+
+  /* ===== NAVBAR (fija, glass, adaptable): copiada de kcoleyv.html ===== */
+  .navbar{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    box-sizing:border-box;
+    --nb-glass-bg:rgba(0,0,0,0.32);
+    color:var(--nb-text, var(--paper));
+    background:var(--nb-glass-bg);
+    border-bottom:1px solid var(--nb-glass-border, var(--glass-dark-border));
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    transition:color .3s ease, background .3s ease, border-color .3s ease;
+  }
+  .navbar[data-on="light"]{
+    --nb-text:var(--ink); --nb-glass-bg:var(--glass-light-bg); --nb-glass-border:var(--glass-light-border);
+  }
+  .navbar-row{display:flex; justify-content:space-between; align-items:center; padding:1rem 6vw;}
+  .monogram{font-family:var(--mono); font-weight:500; font-size:1rem; letter-spacing:0.1em; border:1px solid var(--nb-glass-border, var(--glass-dark-border)); border-radius:50%; width:2.6rem; height:2.6rem; display:flex; align-items:center; justify-content:center; transition:border-color .3s ease;}
+  .nav-links{display:flex; gap:2.25rem; font-family:var(--mono); font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase;}
+  .nav-links a{position:relative; padding-bottom:2px; opacity:0.85; transition:opacity .2s;}
+  .nav-links a:hover, .nav-links a[aria-current]{opacity:1;}
+  .nav-links a::after{content:''; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--accent); transition:width .25s ease;}
+  .nav-links a:hover::after, .nav-links a[aria-current]::after{width:100%;}
+  .nav-toggle{
+    display:none; background:none; border:none; color:inherit; cursor:pointer;
+    width:2.2rem; height:2.2rem; padding:0; align-items:center; justify-content:center; position:relative;
+  }
+  .nav-toggle svg{width:22px; height:22px; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); transition:opacity .2s ease;}
+  .nav-toggle .icon-close{opacity:0;}
+  .navbar[data-open="true"] .nav-toggle .icon-burger{opacity:0;}
+  .navbar[data-open="true"] .nav-toggle .icon-close{opacity:1;}
+  .nav-dropdown{
+    display:flex; flex-direction:column;
+    max-height:0; overflow:hidden;
+    transition:max-height .35s ease;
+  }
+  .navbar[data-open="true"] .nav-dropdown{max-height:20rem;}
+  .nav-dropdown a{
+    padding:1.1rem 6vw; font-family:var(--sans); font-weight:600; font-size:0.95rem;
+    letter-spacing:0.02em; color:var(--nb-text, var(--paper));
+    border-top:1px solid var(--nb-glass-border, var(--glass-dark-border));
+    transition:background .2s ease, border-color .3s ease;
+  }
+  .nav-dropdown a:hover{background:var(--accent-soft);}
+
+  /* Controles añadidos a la navbar: idioma y modo */
+  .nav-ctrl{display:flex; align-items:center; gap:0.75rem;}
+  .seg{display:flex; padding:2px; border:1px solid var(--nb-glass-border, var(--glass-dark-border)); border-radius:999px; transition:border-color .3s ease;}
+  .seg button{font-size:0.72rem; font-weight:600; letter-spacing:0.08em; padding:0.28rem 0.65rem; border-radius:999px; opacity:0.75; transition:background .2s, opacity .2s;}
+  .seg button[aria-pressed="true"]{background:var(--accent); color:var(--dark-deep); opacity:1;}
+  .sw{position:relative; width:3.4rem; height:1.9rem; border-radius:999px; border:1px solid var(--nb-glass-border, var(--glass-dark-border)); transition:border-color .3s ease;}
+  .knob{position:absolute; top:3px; left:3px; width:1.4rem; height:1.4rem; border-radius:50%; background:var(--accent); color:var(--dark-deep); display:grid; place-items:center; transition:transform .25s ease;}
+  .knob svg{width:13px; height:13px; grid-area:1/1;}
+  .knob .m{display:none;}
+  .sw[aria-checked="true"] .knob{transform:translateX(1.5rem);}
+  .sw[aria-checked="true"] .knob .s{display:none;}
+  .sw[aria-checked="true"] .knob .m{display:block;}
+
+  /* ===== Layout del post ===== */
+  .post-section{padding:8rem 6vw 7rem;}
+  .layout{display:grid; grid-template-columns:1fr minmax(0,720px) 1fr; column-gap:2.5rem; max-width:1180px; margin:0 auto;}
+  .post{grid-column:2; grid-row:1;}
+  .rail{grid-column:1; grid-row:1; justify-self:end; align-self:start; position:sticky; top:8rem; display:flex; flex-direction:column; gap:0.6rem;}
+  .rail :is(a,button){position:relative; display:grid; place-items:center; width:2.75rem; height:2.75rem; border-radius:50%; border:1px solid var(--line); background:var(--card-bg); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); transition:background .2s ease, border-color .2s ease, color .2s ease;}
+  .rail :is(a,button):hover, .rail .ok{background:var(--accent); border-color:var(--accent); color:var(--dark-deep);}
+  .rail svg{width:18px; height:18px;}
+  .i-check{display:none;} .ok .i-check{display:block;} .ok .i-link{display:none;}
+  .tip{position:absolute; right:calc(100% + 0.7rem); top:50%; transform:translateY(-50%); white-space:nowrap; padding:0.3rem 0.7rem; border-radius:8px; background:var(--tip-bg); color:var(--tip-fg); font-size:0.72rem; font-weight:500; letter-spacing:0.04em; opacity:0; pointer-events:none; transition:opacity .15s;}
+  .rail :is(a,button):is(:hover,:focus-visible) .tip{opacity:1;}
+
+  .cover{position:relative; margin-bottom:1.75rem; aspect-ratio:16/9; border-radius:18px; overflow:hidden; background:linear-gradient(160deg, var(--dark-deep) 30%, #3d4806 70%, var(--accent));}
+  .cover img{width:100%; height:100%; object-fit:cover;}
+  .cover.ph::after{content:''; position:absolute; inset:0; opacity:0.14; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");}
+  .tags{display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:1.25rem;}
+  .tags a, .chip{display:inline-flex; align-items:center; gap:0.5rem; padding:0.35rem 0.85rem; border:1px solid var(--line); border-radius:999px; font-family:var(--mono); font-size:0.72rem; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; transition:background .2s ease, border-color .2s ease;}
+  .tags a:hover, .chip:hover{background:var(--accent-soft); border-color:var(--accent);}
+  .post h1{font-size:clamp(2.2rem, 3.4vw + 1rem, 3.5rem); margin-bottom:1.1rem;}
+  .meta{display:flex; flex-wrap:wrap; gap:0.3rem 1.5rem; font-size:0.875rem; color:var(--soft); padding-bottom:2rem; margin-bottom:2.25rem; border-bottom:1px solid var(--line);}
+
+  .prose{font-size:1.0625rem; line-height:1.75;}
+  .prose p, .prose ul{margin-bottom:1.4rem;}
+  .prose .lede{font-size:1.25rem; line-height:1.6; font-weight:500;}
+  .prose h2{font-size:1.7rem; font-weight:700; line-height:1.15; margin:2.6rem 0 0.8rem;}
+  .prose a{text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:2px; text-underline-offset:3px;}
+  .prose em{font-style:italic; color:inherit;}
+  .prose blockquote{margin:2.2rem 0; padding:0.2rem 0 0.2rem 1.4rem; border-left:3px solid var(--accent); font-size:1.3rem; line-height:1.45; font-weight:500;}
+  .prose ul{list-style:disc; padding-left:1.25rem;}
+  .prose li{margin-bottom:0.4rem;}
+  .prose li::marker{color:var(--accent);}
+  .prose figure{margin:2.4rem 0;}
+  .fig{aspect-ratio:3/2; border-radius:14px; border:1px dashed var(--line); background:var(--card-bg);}
+  figcaption{margin-top:0.6rem; font-size:0.8125rem; color:var(--soft);}
+
+  .author{display:flex; gap:1.4rem; align-items:flex-start; margin-top:3.5rem; padding:2rem; background:var(--card-bg); border:1px solid var(--line); border-radius:18px; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:var(--card-shadow);}
+  .avatar{flex:none; width:4.75rem; height:4.75rem; border-radius:50%; overflow:hidden; display:grid; place-items:center; background:linear-gradient(180deg, #3a3a3a 35%, var(--accent)); color:var(--paper); font-weight:800; letter-spacing:0.06em;}
+  .avatar img{width:100%; height:100%; object-fit:cover;}
+  .author h3{font-size:1.2rem; font-weight:700; margin-bottom:0.3rem;}
+  .author p{font-size:0.95rem; color:var(--soft); margin-bottom:1rem; max-width:52ch;}
+  .soc{display:flex; flex-wrap:wrap; gap:0.5rem;}
+  .chip svg{width:14px; height:14px;}
+
+  /* ===== FOOTER: copiado de kcoleyv.html ===== */
+  .footer{background:var(--dark-deep); color:var(--muted-dark); padding:2.8rem 6vw; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; font-family:var(--mono); font-size:0.72rem; letter-spacing:0.04em;}
+  .footer-links{display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;}
+  .footer-links a:hover{color:var(--accent);}
+  .footer-sep{opacity:0.45;}
+
+  /* ===== Responsive ===== */
+  @media (max-width:1199px){
+    .layout{display:block; max-width:720px;}
+    .rail{position:fixed; z-index:90; top:auto; bottom:1rem; left:50%; transform:translateX(-50%); flex-direction:row; padding:0.5rem; border-radius:999px; background:var(--bar-bg); border:1px solid var(--line); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);}
+    .tip{right:auto; left:50%; top:auto; bottom:calc(100% + 1.1rem); transform:translateX(-50%);}
+    .post-section{padding-bottom:8rem;}
+  }
+  @media (max-width:900px){ .nav-links{gap:1.25rem;} }
+  @media (max-width:640px){
+    .nav-links{display:none;}
+    .nav-toggle{display:flex;}
+    .post-section{padding-top:6.5rem;}
+    .author{flex-direction:column; padding:1.6rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="i-li" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+</svg>
+
+<nav class="navbar" id="navbar" data-on="light" data-open="false">
+  <div class="navbar-row">
+    <a class="monogram" href="/" aria-label="kcoleyv.com">KC</a>
+    <div class="nav-links">
+      <a href="/#about"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a>
+      <a href="/#services"><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <a href="/#contact"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+    </div>
+    <div class="nav-ctrl">
+      <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="sw" id="modeSw" type="button" role="switch" aria-checked="false">
+        <span class="knob"><svg class="s"><use href="#i-sun"/></svg><svg class="m"><use href="#i-moon"/></svg></span>
+        <span class="sr"><span data-l="es">Modo oscuro</span><span data-l="en">Dark mode</span></span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDropdown">
+        <svg class="icon-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="nav-dropdown" id="navDropdown">
+    <a href="/#about"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a>
+    <a href="/#services"><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+  </div>
+</nav>
+
+<main class="post-section" id="postMain" data-theme="light">
+<div class="layout">
+
+  <article class="post">
+    <!-- Portada: quita la clase "ph" y pon <img src="..." alt="..." width="1600" height="900"> -->
+    <figure class="cover ph"></figure>
+
+    <ul class="tags">
+      <li><a href="/blog/?tag=branding">Branding</a></li>
+      <li><a href="/blog/?tag=identidad-visual"><span data-l="es">Identidad visual</span><span data-l="en">Visual identity</span></a></li>
+      <li><a href="/blog/?tag=diseno-grafico"><span data-l="es">Diseño gráfico</span><span data-l="en">Graphic design</span></a></li>
+    </ul>
+
+    <h1><span data-l="es">Una identidad visual cabe en tres decisiones</span><span data-l="en">A visual identity fits in three decisions</span></h1>
+
+    <div class="meta">
+      <span data-l="es">Por Kevin Coley</span><span data-l="en">By Kevin Coley</span>
+      <time datetime="2026-12-11"><span data-l="es">11 de diciembre de 2026</span><span data-l="en">December 11, 2026</span></time>
+      <span data-l="es">6 min de lectura</span><span data-l="en">6 min read</span>
+    </div>
+
+    <!-- ===== Contenido en español ===== -->
+    <div class="prose" data-l="es">
+      <p class="lede">Antes de abrir el programa de diseño, una marca necesita tres respuestas. Todo lo demás, desde el logo hasta la paleta, se deriva de ahí.</p>
+      <h2>Qué dice la marca</h2>
+      <p>Una frase que cualquier persona del equipo pueda repetir sin dudar. Si necesita dos párrafos para explicarse, todavía no está lista. Empieza por lo que haces, para quién, y qué cambia cuando lo haces bien.</p>
+      <blockquote>Un logo no explica una marca; la recuerda.</blockquote>
+      <h2>Cómo suena</h2>
+      <p>El tono de voz decide si un texto de 40 palabras se siente cercano o distante. Elige dos adjetivos, por ejemplo directo y cálido, y revisa cada pieza contra ellos antes de publicar.</p>
+      <figure>
+        <div class="fig" role="img" aria-label="Imagen de ejemplo"></div>
+        <figcaption>Pie de imagen de ejemplo: tablero de decisiones de una marca.</figcaption>
+      </figure>
+      <h2>Dónde vive</h2>
+      <p>Una identidad se prueba en su lugar de uso: una cabecera de LinkedIn, un perfil de 40 píxeles, un PDF impreso. Diseña primero para el espacio más pequeño y más exigente. Tres pruebas rápidas:</p>
+      <ul>
+        <li>¿Se reconoce en blanco y negro?</li>
+        <li>¿Se lee a 40 píxeles?</li>
+        <li>¿Funciona sobre fondo claro y oscuro?</li>
+      </ul>
+      <p>¿Quieres aplicar esto a tu marca? <a href="/#contact">Escríbeme</a>.</p>
+    </div>
+
+    <!-- ===== Content in English ===== -->
+    <div class="prose" data-l="en">
+      <p class="lede">Before opening any design software, a brand needs three answers. Everything else, from the logo to the palette, follows from them.</p>
+      <h2>What the brand says</h2>
+      <p>One sentence anyone on the team can repeat without hesitating. If it takes two paragraphs to explain, it isn't ready. Start with what you do, for whom, and what changes when you do it well.</p>
+      <blockquote>A logo doesn't explain a brand; it reminds people of it.</blockquote>
+      <h2>How it sounds</h2>
+      <p>Tone of voice decides whether a 40-word text feels close or distant. Pick two adjectives, say direct and warm, and check every piece against them before publishing.</p>
+      <figure>
+        <div class="fig" role="img" aria-label="Sample image"></div>
+        <figcaption>Sample caption: a brand decision board.</figcaption>
+      </figure>
+      <h2>Where it lives</h2>
+      <p>An identity is tested where it's used: a LinkedIn banner, a 40-pixel profile picture, a printed PDF. Design first for the smallest, most demanding space. Three quick tests:</p>
+      <ul>
+        <li>Is it recognizable in black and white?</li>
+        <li>Is it legible at 40 pixels?</li>
+        <li>Does it work on light and dark backgrounds?</li>
+      </ul>
+      <p>Want to apply this to your brand? <a href="/#contact">Get in touch</a>.</p>
+    </div>
+
+    <aside class="author">
+      <!-- Reemplaza por <img src="/img/kevin.png" alt="Kevin Coley"> -->
+      <div class="avatar" aria-hidden="true">KC</div>
+      <div>
+        <h3>Kevin Coley</h3>
+        <p data-l="es">Diseñador gráfico y estratega visual en Cartagena de Indias. Trabajo en diseño, ilustración, content marketing y copywriting.</p>
+        <p data-l="en">Graphic designer and visual strategist based in Cartagena de Indias, Colombia. I work across design, illustration, content marketing and copywriting.</p>
+        <div class="soc">
+          <a class="chip" href="https://www.linkedin.com/in/kcoleyv" target="_blank" rel="noopener"><svg><use href="#i-li"/></svg>LinkedIn</a>
+          <a class="chip" href="https://www.instagram.com/kcoleyv" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Instagram</a>
+          <a class="chip" href="mailto:hola@kcoleyv.com"><svg><use href="#i-mail"/></svg>hola@kcoleyv.com</a>
+        </div>
+      </div>
+    </aside>
+  </article>
+
+  <!-- Compartir: fijo al hacer scroll; barra inferior en pantallas pequeñas -->
+  <div class="rail" role="group" aria-labelledby="sh">
+    <span id="sh" class="sr"><span data-l="es">Compartir</span><span data-l="en">Share</span></span>
+    <button id="copy" type="button">
+      <svg class="i-link"><use href="#i-link"/></svg><svg class="i-check"><use href="#i-check"/></svg>
+      <span class="tip"><span data-l="es">Copiar enlace</span><span data-l="en">Copy link</span></span>
+    </button>
+    <a data-net="li" href="https://www.linkedin.com/" target="_blank" rel="noopener"><svg><use href="#i-li"/></svg><span class="tip">LinkedIn</span></a>
+    <a data-net="x" href="https://x.com/" target="_blank" rel="noopener"><svg><use href="#i-x"/></svg><span class="tip">X</span></a>
+    <a data-net="fb" href="https://www.facebook.com/" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg><span class="tip">Facebook</span></a>
+    <span id="live" class="sr" aria-live="polite"></span>
+  </div>
+
+</div>
+</main>
+
+<footer class="footer" id="footer" data-theme="dark">
+  <span>Kevin Coley © 2026</span>
+  <div class="footer-links">
+    <a href="mailto:hola@kcoleyv.com">hola@kcoleyv.com</a>
+    <span class="footer-sep">·</span>
+    <a href="https://www.linkedin.com/in/kcoleyv" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <span class="footer-sep">·</span>
+    <span>Cartagena de Indias, Colombia</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document, r=d.documentElement, $=function(s){return d.querySelector(s)};
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+
+  /* ---- Menú desplegable móvil (≤640px): igual que kcoleyv.html ---- */
+  var navbar=$('#navbar'), toggle=$('#navToggle'), dropdown=$('#navDropdown');
+  var MENU={es:['Abrir menú','Cerrar menú'], en:['Open menu','Close menu']};
+  function setOpen(open){
+    navbar.setAttribute('data-open', open?'true':'false');
+    toggle.setAttribute('aria-expanded', open?'true':'false');
+    toggle.setAttribute('aria-label', MENU[r.lang][open?1:0]);
+  }
+  toggle.addEventListener('click', function(){ setOpen(navbar.getAttribute('data-open')!=='true'); });
+  dropdown.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setOpen(false); }); });
+  window.addEventListener('resize', function(){ if(window.innerWidth>640) setOpen(false); });
+
+  /* ---- Navbar adaptable: en cada frame de scroll mide qué sección queda bajo la navbar ---- */
+  var sections=Array.prototype.slice.call(d.querySelectorAll('[data-theme]')), ticking=false;
+  function updateNavbarTheme(){
+    ticking=false;
+    var probeY=navbar.offsetHeight+1, current=null, i, j;
+    for(i=0;i<sections.length;i++){
+      var rect=sections[i].getBoundingClientRect();
+      if(rect.top<=probeY && rect.bottom>probeY){ current=sections[i]; break; }
+    }
+    if(!current){
+      for(j=sections.length-1;j>=0;j--){
+        if(sections[j].getBoundingClientRect().top<=probeY){ current=sections[j]; break; }
+      }
+    }
+    if(current) navbar.setAttribute('data-on', current.getAttribute('data-theme')==='dark'?'dark':'light');
+  }
+  function onScroll(){ if(!ticking){ window.requestAnimationFrame(updateNavbarTheme); ticking=true; } }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  d.addEventListener('kc:mode', onScroll);
+
+  /* ---- Modo claro / oscuro (claro por defecto) ---- */
+  var main=$('#postMain'), sw=$('#modeSw');
+  function setMode(m,save){
+    r.dataset.mode=m; main.setAttribute('data-theme',m);
+    sw.setAttribute('aria-checked', m==='dark');
+    if(save) store('kc-mode',m);
+    d.dispatchEvent(new Event('kc:mode'));
+  }
+  sw.addEventListener('click', function(){ setMode(r.dataset.mode==='dark'?'light':'dark',1); });
+
+  /* ---- Idioma ES/EN: alterna el contenido y actualiza título y meta tags ---- */
+  var META={
+    es:{t:'Una identidad visual cabe en tres decisiones', d:'Antes de elegir un logo o una paleta, conviene fijar tres cosas: qué dice la marca, cómo suena y dónde vive.'},
+    en:{t:'A visual identity fits in three decisions', d:'Before picking a logo or a palette, settle three things: what the brand says, how it sounds, and where it lives.'}
+  }, LIVE={es:'Enlace copiado', en:'Link copied'};
+  function meta(s,v){var e=$(s); if(e) e.setAttribute('content',v);}
+  function setLang(l,save){
+    var m=META[l]; r.lang=l; d.title=m.t+' | Kevin Coley';
+    meta('meta[name=description]',m.d);
+    meta('meta[property="og:title"]',m.t); meta('meta[property="og:description"]',m.d);
+    meta('meta[name="twitter:title"]',m.t); meta('meta[name="twitter:description"]',m.d);
+    meta('meta[property="og:locale"]', l==='en'?'en_US':'es_CO');
+    d.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l); });
+    setOpen(navbar.getAttribute('data-open')==='true');
+    if(save) store('kc-lang',l);
+  }
+  d.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang,1); }); });
+
+  /* ---- Compartir ---- */
+  function canon(){var c=$('link[rel=canonical]'); return c?c.href:location.href;}
+  var NET={
+    li:function(u){return 'https://www.linkedin.com/sharing/share-offsite/?url='+u;},
+    x:function(u,t){return 'https://x.com/intent/post?url='+u+'&text='+t;},
+    fb:function(u){return 'https://www.facebook.com/sharer/sharer.php?u='+u;}
+  };
+  function build(a){ a.href=NET[a.dataset.net](encodeURIComponent(canon()), encodeURIComponent(d.title)); }
+  d.querySelectorAll('[data-net]').forEach(function(a){ build(a); a.addEventListener('click', function(){ build(a); }); });
+
+  var cp=$('#copy'), live=$('#live');
+  cp.addEventListener('click', function(){
+    var u=canon();
+    function ok(){ cp.classList.add('ok'); live.textContent=LIVE[r.lang]; setTimeout(function(){ cp.classList.remove('ok'); live.textContent=''; },2000); }
+    (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).catch(function(){
+      var i=d.createElement('input'); i.value=u; d.body.appendChild(i); i.select();
+      try{d.execCommand('copy')}catch(e){} i.remove();
+    }).then(ok);
+  });
+
+  /* ---- Inicio ---- */
+  setLang(r.lang==='en'?'en':'es',0);
+  setMode(r.dataset.mode==='dark'?'dark':'light',0);
+  updateNavbarTheme();
+})();
+</script>
+</body>
+</html>
