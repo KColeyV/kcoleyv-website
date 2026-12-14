@@ -216,7 +216,7 @@ if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
 </footer>
 
 <!-- Datos de ejemplo: solo se usan al abrir este archivo con doble clic (file://). Puedes borrarlos. -->
-<script type="application/json" id="seed">[{"slug":"identidad-visual-tres-decisiones","url":"/blog/identidad-visual-tres-decisiones.html","date":"2026-12-11","readMin":6,"cover":null,"tags":[{"slug":"branding","es":"Branding","en":"Branding"},{"slug":"identidad-visual","es":"Identidad visual","en":"Visual identity"}],"es":{"title":"Una identidad visual cabe en tres decisiones","excerpt":"Antes de elegir un logo o una paleta, conviene fijar tres cosas: qué dice la marca, cómo suena y dónde vive."},"en":{"title":"A visual identity fits in three decisions","excerpt":"Before picking a logo or a palette, settle three things: what the brand says, how it sounds, and where it lives."}},{"slug":"tono-de-voz-dos-adjetivos","url":"/blog/tono-de-voz-dos-adjetivos.html","date":"2026-11-27","readMin":4,"cover":null,"tags":[{"slug":"branding","es":"Branding","en":"Branding"},{"slug":"copywriting","es":"Copywriting","en":"Copywriting"}],"es":{"title":"Un tono de voz con dos adjetivos","excerpt":"Texto de ejemplo: cómo definir cómo suena una marca sin escribir un manual de cuarenta páginas."},"en":{"title":"A tone of voice in two adjectives","excerpt":"Sample text: how to define how a brand sounds without writing a forty-page manual."}},{"slug":"portafolio-que-se-lee-en-un-minuto","url":"/blog/portafolio-que-se-lee-en-un-minuto.html","date":"2026-11-10","readMin":5,"cover":null,"tags":[{"slug":"diseno-grafico","es":"Diseño gráfico","en":"Graphic design"}],"es":{"title":"Un portafolio que se lee en un minuto","excerpt":"Texto de ejemplo: qué mostrar, qué dejar fuera y cómo ordenar los proyectos para quien tiene poco tiempo."},"en":{"title":"A portfolio you can read in a minute","excerpt":"Sample text: what to show, what to leave out, and how to order projects for someone short on time."}},{"slug":"ilustracion-en-la-marca","url":"/blog/ilustracion-en-la-marca.html","date":"2026-10-22","readMin":7,"cover":null,"tags":[{"slug":"ilustracion","es":"Ilustración","en":"Illustration"},{"slug":"branding","es":"Branding","en":"Branding"}],"es":{"title":"Ilustración como parte de la marca","excerpt":"Texto de ejemplo: cuándo una ilustración suma identidad y cuándo es solo decoración."},"en":{"title":"Illustration as part of the brand","excerpt":"Sample text: when an illustration adds identity and when it is just decoration."}}]</script>
+<script type="application/json" id="seed">[]</script>
 
 <script>
 /*
@@ -272,8 +272,8 @@ if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
 
   /* ---- Textos de la interfaz y metadatos por idioma ---- */
   var T={
-    es:{all:'Todas', min:'min de lectura', read:'Leer entrada', more:'Ver más entradas', empty:'Aún no hay entradas en esta etiqueta.', err:'No se pudieron cargar las entradas. Inténtalo de nuevo más tarde.', one:'entrada', many:'entradas', loc:'es-CO'},
-    en:{all:'All', min:'min read', read:'Read post', more:'Show more posts', empty:'No posts under this tag yet.', err:'Posts could not be loaded. Please try again later.', one:'post', many:'posts', loc:'en-US'}
+    es:{all:'Todas', min:'min de lectura', read:'Leer entrada', more:'Ver más entradas', empty:'Aún no hay entradas en esta etiqueta.', emptyAll:'Aún no hay entradas.', err:'No se pudieron cargar las entradas. Inténtalo de nuevo más tarde.', one:'entrada', many:'entradas', loc:'es-CO'},
+    en:{all:'All', min:'min read', read:'Read post', more:'Show more posts', empty:'No posts under this tag yet.', emptyAll:'No posts yet.', err:'Posts could not be loaded. Please try again later.', one:'post', many:'posts', loc:'en-US'}
   };
   var META={
     es:{t:'Blog | Kevin Coley', d:'Ideas y aprendizajes sobre diseño, marca y estrategia visual.'},
@@ -282,7 +282,7 @@ if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
   function meta(s,v){var e=$(s); if(e) e.setAttribute('content',v);}
 
   /* ---- Listado ---- */
-  var PAGE=9, shown=PAGE, posts=[], failed=false;
+  var PAGE=9, shown=PAGE, posts=[], failed=false, loaded=false;
   var tag=(new URLSearchParams(location.search).get('tag')||'');
   var grid=$('#grid'), filters=$('#filters'), stateEl=$('#state'), moreBtn=$('#more'), status=$('#status');
 
@@ -303,7 +303,7 @@ if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
         +'<span class="pc-more" aria-hidden="true">'+t.read+' →</span></div></li>';
     }).join('');
     stateEl.hidden=!(failed||!list.length);
-    stateEl.textContent=failed?t.err:(list.length?'':t.empty);
+    stateEl.textContent=failed?t.err:(list.length?'':(tag?t.empty:t.emptyAll));
     moreBtn.hidden=list.length<=shown; moreBtn.textContent=t.more;
     status.textContent=failed?'':list.length+' '+(list.length===1?t.one:t.many);
   }
@@ -324,7 +324,7 @@ if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
     d.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang===l); });
     setOpen(navbar.getAttribute('data-open')==='true');
     if(save) store('kc-lang',l);
-    if(posts.length||failed) render();
+    if(loaded||failed) render();
   }
   d.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang,1); }); });
 
@@ -333,7 +333,7 @@ if(m==='dark')d.dataset.mode='dark';if(l==='en')d.lang='en'}catch(e){}
     fetch('/blog/posts.json',{cache:'no-cache'}).then(function(res){ if(!res.ok) throw 0; return res.json(); })
     .catch(function(){ if(location.protocol==='file:') return JSON.parse($('#seed').textContent); throw 0; })
     .then(function(data){
-      posts=data.sort(function(a,b){ return a.date<b.date?1:-1; }); render();
+      posts=data.sort(function(a,b){ return a.date<b.date?1:-1; }); loaded=true; render();
     }).catch(function(){ failed=true; render(); });
   }
 
